@@ -1,0 +1,7 @@
+name = "anubis-redirect"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Set the signing secret with:
+#   wrangler secret put ANUBIS_SECRET
+# (or `wrangler dev --var ANUBIS_SECRET:dev-secret` locally)
